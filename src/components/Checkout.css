@@ -1,0 +1,61 @@
+.checkout-container {
+  padding: 2rem;
+}
+
+.checkout-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.checkout-table th,
+.checkout-table td {
+  padding: 5px;
+  border: 1px solid #ddd;
+}
+
+.checkout-summary {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+}
+.deleteBtn{
+  color: white;
+  background-color: rgb(145, 10, 10);
+  border: none;
+  border-radius: 10px;
+  padding: 6px;
+  margin: 10px;
+  cursor: pointer;
+}
+.update-quantity{
+  color: rgba(26, 26, 217, 0.608);
+  cursor: pointer;
+}
+.inputtingUpdate{
+  width: 40px;
+}
+.editingQuantity{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.saveBtn{
+  
+  color: white;
+  background-color: rgb(35, 103, 15);
+  border: none;
+  border-radius: 10px;
+  padding: 6px;
+  margin: 10px;
+  cursor: pointer;
+
+}
+.cancelBtn{
+  
+  color: white;
+  background-color: rgb(145, 10, 10);
+  border: none;
+  border-radius: 10px;
+  padding: 6px;
+  margin: 10px;
+  cursor: pointer;
+}

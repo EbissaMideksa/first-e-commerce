@@ -1,0 +1,85 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+.nav-bar{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+.nav-bar ul{
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  gap: 1.5rem;
+  padding: 15px;
+  margin: 10px;
+  background-color: rgb(233, 244, 243);
+  border: 0;
+  border-radius: 30px;
+  font-size: 18px;
+
+}
+.nav-bar a.active{
+  color: red;
+}
+.nav-bar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.logo{
+  width: 130px;
+}
+.start-btn{
+  background-color: black;
+  color: white;
+  padding: 10px;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.form-filling{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+   max-width: 400px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #e8e4e4;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  font-size: 18px;
+  color: #333;
+}
+.form-filling input {
+  margin: 10px 0;
+  padding: 8px;
+  font-size: 16px;
+  width: 100%;
+  max-width: 300px;
+}
+
+
+.nav-bar-sub {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 10px;
+  background-color: #f3f3f3;
+  border-radius: 20px;
+  margin: 1rem auto;
+  width: fit-content;
+}
+
+.nav-bar-sub a.active{
+  color: red;
+}
+
+.nav-bar a:hover,
+.nav-bar-sub a:hover {
+  color: #007bff;
+  transition: color 0.2s ease-in-out;
+}
